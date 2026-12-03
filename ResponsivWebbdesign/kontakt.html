@@ -12,15 +12,15 @@
   <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
 
   <header>
-    <nav class="nav-card" aria-label="Huvudmeny">
-      <p class="nav-card__text">Navigation</p>
-      <ul class="nav-card__list" aria-labelledby="nav-heading">
-        <li class="nav-card__item"><a class="nav-card__link" href="index.html">Startsida</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="kompetenser.html">Mina Kompetenser</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="projekt.html">Mina Projekt</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="kontakt.html" aria-current="page">Kontakta mig</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="utbildningocherfarenhet.html">Min utbildning och mina erfarenheter</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="referenser.html">Mina referenser</a></li>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <p class="site-nav__text" id="nav-heading">Navigation</p>
+      <ul class="site-nav__pages">
+        <li class="site-nav__entry"><a class="site-nav__page" href="index.html">Startsida</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="kompetenser.html">Mina Kompetenser</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="projekt.html">Mina Projekt</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page site-nav__page--current" href="kontakt.html" aria-current="page">Kontakta mig</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="utbildningocherfarenhet.html">Min utbildning och mina erfarenheter</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="referenser.html">Mina referenser</a></li>
       </ul>
     </nav>
   </header>
@@ -30,7 +30,7 @@
       <h1 id="page-title" class="contact-section__title">Kontakta Beetlejuice</h1>
 
       <!-- JS: Kopierar e-postadressen vid klick -->
-      <button type="button" class="contact-section__btn"
+      <button type="button" class="contact-section__copy-button"
               data-js-action="copy-email"
               data-email="beetlejuice@afterlife.se">
         Kopiera e-post
@@ -39,29 +39,29 @@
 
       <form class="contact-form" action="tack.php" method="post">
         <label class="contact-form__label" for="name">Namn:</label>
-        <input class="contact-form__input" type="text" id="name" name="name" required>
+        <input class="contact-form__field" type="text" id="name" name="name" required>
 
         <label class="contact-form__label" for="email">E-post:</label>
-        <input class="contact-form__input" type="email" id="email" name="email" required>
+        <input class="contact-form__field" type="email" id="email" name="email" required>
 
         <label class="contact-form__label" for="message">Meddelande:</label>
-        <textarea class="contact-form__textarea" id="message" name="message" rows="4" required></textarea>
+        <textarea class="contact-form__big-field" id="message" name="message" rows="4" required></textarea>
 
         <label class="contact-form__label" for="selection">Ärende</label>
-        <select class="contact-form__select" id="selection" name="selection" required>
+        <select class="contact-form__choice" id="selection" name="selection" required>
           <option value="">Välj ett ärende</option>
           <option value="Bokning">Bokning</option>
           <option value="Samarbete">Samarbete</option>
           <option value="Övrigt">Övrigt</option>
         </select>
 
-        <button class="contact-form__submit" type="submit">Skicka</button>
+        <button class="contact-form__action" type="submit">Skicka</button>
       </form>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p class="site-footer__text">Powered by Aron Alatalo and Emil Blom</p>
+    <p class="site-footer__credits">Powered by Aron Alatalo and Emil Blom</p>
   </footer>
 </body>
 </html>

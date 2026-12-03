@@ -12,20 +12,21 @@
   <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
 
   <header>
-    <nav class="nav-card" aria-label="Huvudmeny">
-      <p class="nav-card__text" id="nav-heading">Navigation</p>
-      <ul class="nav-card__list" aria-labelledby="nav-heading">
-        <li class="nav-card__item"><a class="nav-card__link" href="index.html">Startsida</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="kompetenser.html">Mina Kompetenser</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="projekt.html">Mina Projekt</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="kontakt.html">Kontakta mig</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="utbildningocherfarenhet.html" aria-current="page">Min utbildning och mina erfarenheter</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="referenser.html">Mina referenser</a></li>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <p class="site-nav__text" id="nav-heading">Navigation</p>
+      <ul class="site-nav__pages">
+        <li class="site-nav__entry"><a class="site-nav__page" href="index.html">Startsida</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="kompetenser.html">Mina Kompetenser</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="projekt.html">Mina Projekt</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="kontakt.html">Kontakta mig</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page site-nav__page--current" href="utbildningocherfarenhet.html" aria-current="page">Min utbildning och mina erfarenheter</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="referenser.html">Mina referenser</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="main-content">
+  <main id="main-content" class="main-content">
+    <h1 id="page-title" class="main-content__title">Min utbildning och mina erfarenheter</h1>
     <section class="education-card" aria-labelledby="education-title">
       <h2 id="education-title" class="education-card__title">Mina Utbildningar</h2>
       <ul class="education-card__list">
@@ -38,19 +39,20 @@
           <p class="education-card__text">Inget.</p>
         </li>
       </ul>
-      <section class="experience-card" aria-labelledby="experience-title">
-        <h2 id="experience-title" class="experience-card__title">Mina Erfarenheter</h2>
-        <ul class="experience-card__list">
-          <li class="experience-card__item">
-            <h3 class="experience-card__subtitle">Truckförare</h3>
-            <p class="experience-card__text">Självklart är jag en truckförare! Haft kort i så där 10 år!</p>
-          </li>
-        </ul>
-      </section>
+    </section>
+    <section class="experience-card" aria-labelledby="experience-title">
+      <h2 id="experience-title" class="experience-card__title">Mina Erfarenheter</h2>
+      <ul class="experience-card__list">
+        <li class="experience-card__item">
+          <h3 class="experience-card__subtitle">Truckförare</h3>
+          <p class="experience-card__text">Självklart är jag en truckförare! Haft kort i så där 10 år!</p>
+        </li>
+      </ul>
+    </section>
   </main>
 
-  <footer>
-    <p>Powered by Aron Alatalo and Emil Blom</p>
+  <footer class="site-footer">
+    <p class="site-footer__credits">Powered by Aron Alatalo and Emil Blom</p>
   </footer>
 </body>
 </html>

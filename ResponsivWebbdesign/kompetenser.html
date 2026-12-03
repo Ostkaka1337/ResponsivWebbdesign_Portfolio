@@ -12,38 +12,38 @@
   <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
 
   <header>
-    <nav class="nav-card" aria-label="Huvudmeny">
-      <p class="nav-card__text" id="nav-heading">Navigation</p>
-      <ul class="nav-card__list">
-        <li class="nav-card__item"><a class="nav-card__link" href="index.html">Startsida</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="kompetenser.html" aria-current="page">Mina Kompetenser</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="projekt.html">Mina Projekt</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="kontakt.html">Kontakta mig</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="utbildningocherfarenhet.html">Min utbildning och mina erfarenheter</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="referenser.html">Mina referenser</a></li>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <p class="site-nav__text" id="nav-heading">Navigation</p>
+      <ul class="site-nav__pages">
+        <li class="site-nav__entry"><a class="site-nav__page" href="index.html">Startsida</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page site-nav__page--current" href="kompetenser.html" aria-current="page">Mina Kompetenser</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="projekt.html">Mina Projekt</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="kontakt.html">Kontakta mig</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="utbildningocherfarenhet.html">Min utbildning och mina erfarenheter</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="referenser.html">Mina referenser</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="main-content">
-    <section class="competence-card" aria-labelledby="page-title">
-      <h1 id="page-title" class="competence-card__title">Mina kompetenser!</h1>
+  <main id="main-content" class="main-content">
+    <section class="competence-showcase" aria-labelledby="page-title">
+      <h1 id="page-title" class="competence-showcase__title">Mina kompetenser!</h1>
 
-      <table class="competence-card__table">
+      <table class="competence-showcase__table">
         <thead>
           <tr>
-            <th scope="col" class="competence-card__header">Kompetens</th>
-            <th scope="col" class="competence-card__header">Beskrivning</th>
+            <th scope="col" class="competence-showcase__column-label">Kompetens</th>
+            <th scope="col" class="competence-showcase__column-label">Beskrivning</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="competence-card__row">
-            <td class="competence-card__cell">Humor</td>
-            <td class="competence-card__cell">Som komiker måste jag ju självklart ha ett bra sinne för humor, och det har jag.</td>
+          <tr class="competence-showcase__competence">
+            <td class="competence-showcase__label">Humor</td>
+            <td class="competence-showcase__details">Som komiker måste jag ju självklart ha ett bra sinne för humor, och det har jag.</td>
           </tr>
-          <tr class="competence-card__row">
-            <td class="competence-card__cell">Skådespeleri</td>
-            <td class="competence-card__cell">Eftersom jag är så rolig har jag fått vara med i filmer.</td>
+          <tr class="competence-showcase__competence">
+            <td class="competence-showcase__label">Skådespeleri</td>
+            <td class="competence-showcase__details">Eftersom jag är så rolig har jag fått vara med i filmer.</td>
           </tr>
         </tbody>
       </table>
@@ -51,7 +51,7 @@
   </main>
 
   <footer class="site-footer">
-    <p class="site-footer__text">Powered by Aron Alatalo and Emil Blom</p>
+    <p class="site-footer__credits">Powered by Aron Alatalo and Emil Blom</p>
   </footer>
 </body>
 </html>

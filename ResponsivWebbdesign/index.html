@@ -12,37 +12,37 @@
   <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
   
   <header>
-    <nav class="nav-card" aria-label="Huvudmeny">
-      <p class="nav-card__text" id="nav-heading">Navigation</p>
-      <ul class="nav-card__list">
-        <li class="nav-card__item"><a class="nav-card__link" href="index.html" aria-current="page">Startsida</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="kompetenser.html">Mina Kompetenser</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="projekt.html">Mina Projekt</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="kontakt.html">Kontakta mig</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="utbildningocherfarenhet.html">Min utbildning och mina erfarenheter</a></li>
-        <li class="nav-card__item"><a class="nav-card__link" href="referenser.html">Mina referenser</a></li>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <p class="site-nav__text" id="nav-heading">Navigation</p>
+      <ul class="site-nav__pages">
+        <li class="site-nav__entry"><a class="site-nav__page site-nav__page--current" href="index.html" aria-current="page">Startsida</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="kompetenser.html">Mina Kompetenser</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="projekt.html">Mina Projekt</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="kontakt.html">Kontakta mig</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="utbildningocherfarenhet.html">Min utbildning och mina erfarenheter</a></li>
+        <li class="site-nav__entry"><a class="site-nav__page" href="referenser.html">Mina referenser</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="main-content">
-    <section class="profile-card" aria-labelledby="page-title">
-      <h1 id="page-title" class="profile-card__title">Om mig: Beetlejuice</h1>
-      <figure class="profile-card__figure">
+  <main id="main-content" class="main-content">
+    <section class="bio-view" aria-labelledby="page-title">
+      <h1 id="page-title" class="bio-view__title">Om mig: Beetlejuice</h1>
+      <figure class="bio-view__portrait">
         <img 
-          class="profile-card__image" 
+          class="bio-view__photo" 
           src="images/bild.jpg" 
           alt="Porträtt av Beetlejuice" 
           width="400" 
           height="400">
-        <figcaption class="profile-card__caption">Beetlejuice – Komiker</figcaption>
+        <figcaption class="bio-view__subtitle">Beetlejuice – Komiker</figcaption>
       </figure>
-      <p class="profile-card__text">Beskrivs ofta som en rolig och driven komiker.</p>
+      <p class="bio-view__summary">Beskrivs ofta som en rolig och driven komiker.</p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p class="site-footer__text">Powered by Aron Alatalo and Emil Blom</p>
+    <p class="site-footer__credits">Powered by Aron Alatalo and Emil Blom</p>
   </footer>
 </body>
 </html>
